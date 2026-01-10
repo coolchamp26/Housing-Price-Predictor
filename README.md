@@ -4,7 +4,7 @@ This notebook demonstrates a simple machine learning workflow for predicting Cal
 
 ## Project Overview
 
-The goal of this project is to predict the `median_house_value` based on several features from the California housing dataset. We use a Decision Tree Regressor for this task and evaluate its performance using common regression metrics.
+The goal of this project is to predict the `median_house_value` based on features from the California housing dataset, including `total_rooms`, `total_bedrooms`, `population`, `households`, `median_income`, `housing_median_age`, `latitude`, and `longitude`. We use a Decision Tree Regressor for this task and evaluate its performance using common regression metrics.
 
 ## Dataset
 
