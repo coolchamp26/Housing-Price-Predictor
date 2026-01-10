@@ -1,6 +1,7 @@
 # California Housing Price Prediction
 
 This notebook demonstrates a simple machine learning workflow for predicting California housing prices using a Decision Tree Regressor.
+Just for learning purposes (Just to try decision tree model)
 
 ## Project Overview
 
